@@ -1,7 +1,7 @@
 # mikeyharper.uk 🚀
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/bbe681a0-c05f-4d09-8cb2-401ea1e9bc51/deploy-status)](https://app.netlify.com/projects/mikey/deploys)
-![Astro](https://img.shields.io/badge/Astro-5-BC52EE?logo=astro&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-7-BC52EE?logo=astro&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
@@ -16,7 +16,7 @@ The previous site was built with [Hugo](https://gohugo.io/) and [blogdown](https
 
 The new stack solves all of that:
 
-- ⚡ **Astro 5** — static site generation with zero-JS by default, islands architecture for interactive bits
+- ⚡ **Astro 7** — static site generation with zero-JS by default, islands architecture for interactive bits
 - ⚛️ **React islands** — interactive components (animated stats, GitHub heatmap, terminal 404, command palette) hydrate only when needed
 - 🎨 **Tailwind CSS v4** — dark/light theme with CSS custom properties, no config file
 - 📝 **MDX** — blog posts with embedded React components where needed
@@ -42,7 +42,7 @@ The 23 blog posts were migrated from `.Rmd`/`.html` to `.mdx`, preserving all R-
 
 | Layer | Tools |
 |-------|-------|
-| Framework | Astro 5, React 19, TypeScript |
+| Framework | Astro 7, React 19, TypeScript |
 | Styling | Tailwind CSS v4, CSS custom properties |
 | Content | MDX, Pagefind search, remark plugins |
 | Charts | Recharts, Plotly (via htmlwidget iframes) |

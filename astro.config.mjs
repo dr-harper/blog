@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
+import { unified } from '@astrojs/markdown-remark';
 import react from '@astrojs/react';
 import mdx from '@astrojs/mdx';
 import tailwindcss from '@tailwindcss/vite';
@@ -12,6 +13,9 @@ import { RELAYED } from './src/components/react/heatpump/relayed.mjs';
 export default defineConfig({
   site: 'https://mikeyharper.uk',
   trailingSlash: 'always',
+  // Astro 7 defaults to JSX whitespace rules, which drop the space between inline
+  // elements on separate lines. The templates here rely on that space.
+  compressHTML: true,
   integrations: [
     expressiveCode({
       themes: ['github-dark', 'github-light'],
@@ -26,7 +30,8 @@ export default defineConfig({
   ],
   markdown: {
     syntaxHighlight: false,
-    remarkPlugins: [remarkReadingTime],
+    // Astro 7's default processor doesn't run remark plugins.
+    processor: unified({ remarkPlugins: [remarkReadingTime] }),
   },
   vite: {
     plugins: [tailwindcss()],
